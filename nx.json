@@ -87,5 +87,8 @@
       }
     }
   },
-  "nxCloudUrl": "https://staging.nx.app"
+  "nxCloudUrl": "https://staging.nx.app",
+  "affected": {
+    "legacy": true
+  }
 }
