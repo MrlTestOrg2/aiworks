@@ -6,5 +6,8 @@
     {
       "path": "./apps/aiworks"
     }
-  ]
+  ],
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0"
+  }
 }
