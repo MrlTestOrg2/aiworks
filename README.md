@@ -88,3 +88,7 @@ Open a pull request against `main`. PRs are merged through the merge queue.
 ## Local development
 
 Run `npx nx serve @aiworks/aiworks` to start the dev server.
+
+## Testing
+
+Run `npx nx test @aiworks/aiworks` to run the unit tests.
